@@ -1,5 +1,5 @@
 {
-  "content_sha256": "b20fcfb7ce4fafa089472ad6a69206b18fccd7b4159c9fbd691ad69b58462ef6",
+  "content_sha256": "a7179f46ec916d06e761f869ad953fa5fedfc13a728e374e2b01835d3983dad5",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "5d07d19283aa1440ac4922a86fe72fe6d4db38ef59e9c1c393d185585f7ab455",
+      "sha256": "429a81b96433ee7d1dab2ec301953415f340afcca4a2b24f4d59e221fe4f85fa",
       "source_blob": null
     },
     {
@@ -155,67 +155,67 @@
       "source_blob": "95457730c898cf8a29077cd047ace9ba02dd1566"
     },
     {
-      "bytes": 684529,
+      "bytes": 684548,
       "mode": "100644",
       "path": "visual_proof/guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "574e4d2f62b5273e254d7a82a8e2b886025c4558320bc1adedb26c5e05575c23",
-      "source_blob": "a8d667b4ca5885daccbbeae0979f511f3fdccc0e"
+      "sha256": "2842df8913c002fda6974921b678f3f4c34b626580c1269a48773e811da7f66d",
+      "source_blob": "711e0a394d1c32a68e7f856e68d8d8d15a82bd7b"
     },
     {
-      "bytes": 13290,
+      "bytes": 13438,
       "mode": "100644",
       "path": "visual_proof/guide.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "bba04d80cddb5c7fec734e95364b7714acd38f9b67405c0cdef2df2e04a47dd6",
-      "source_blob": "1cce1ac73e7cea4a1f7e903bac606679e7f77f16"
+      "sha256": "4061940555c9e6c63437cc2e51d0a1243a471ac5242c51e04375274f575e0ecc",
+      "source_blob": "a7aa089975e78e508d11a64bfa0326d90127f1ae"
     },
     {
-      "bytes": 140523,
+      "bytes": 163369,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "a985753f121495405df29e96b23978dc1ba18c675f65f97feb485d033585d7d5",
-      "source_blob": "f2a37058481af705547b458fce48af914fa23cab"
+      "sha256": "8c0b714e0ec52777ddde37ece77c743d6c950c780f5dc3d19d9fa71878f887b7",
+      "source_blob": "8d4c3561e95845edcbcd57f25c5ab4cd6fa25e7e"
     },
     {
-      "bytes": 282019,
+      "bytes": 288664,
       "mode": "100644",
       "path": "visual_proof/pages/page-2.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "2357c87b2ebba28a608851f331b897d833f75616d63d02d1b70e395e05f14081",
-      "source_blob": "8aad57880ec3a3e3f71248ca5f82c6df6d10cfae"
+      "sha256": "083ddfd04e25f5311de6354582d145564e7757d24f017c06f946f2a09558bba9",
+      "source_blob": "3bbdb0c59eb8390802cfd2634b20f23fe0496b99"
     },
     {
-      "bytes": 266426,
+      "bytes": 263368,
       "mode": "100644",
       "path": "visual_proof/pages/page-3.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "1d1ef79ef0e3b80a8893bb3142d2c07ee00f28bd8bce252ea187c176a24c7011",
-      "source_blob": "7df128b35f279442990cc5031bbf6f45686329ea"
+      "sha256": "d226febb96ac13e854c2c9d861d8b21020aa761f1670bb2bc1c0773d7f6dd43a",
+      "source_blob": "4cae663d678ca4de2669a5f37bb3abe0c2cc35a4"
     },
     {
-      "bytes": 278491,
+      "bytes": 279781,
       "mode": "100644",
       "path": "visual_proof/pages/page-4.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "c38ebd381fbe0f548d57b839b7156ccf085f7b06be77f3e0d5eadede5a8b196d",
-      "source_blob": "d04ad52859f7ca56aeaab3ddb985916355492e28"
+      "sha256": "fae60cd1777e685727a05d03a49bef24134905a4b62cd3a9712507fd9cbc0776",
+      "source_blob": "494d32c736b1ca3558c9397d99e3f831da109241"
     },
     {
-      "bytes": 312562,
+      "bytes": 316676,
       "mode": "100644",
       "path": "visual_proof/pages/page-5.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "e315f28b896bda929bd85962c18a0c638fea94e2b5ec0ce44947835f24aae439",
-      "source_blob": "843a175f77264c086f9af73847c7cfaf6431425f"
+      "sha256": "4e138839efb25082c0d42ab01a3078978b402bb495337bb102fa9274b40b8c34",
+      "source_blob": "9997d52d22d02d2196b8c5949cb753c3d8f71a5f"
     }
   ],
   "github": "tavisrudd/transvection-paths",
