@@ -1,0 +1,31 @@
+.tpaths .tp-presets{display:flex;flex-wrap:wrap;justify-content:center;gap:.25em .75em;margin:.35em 0 .6em}
+.tpaths .tp-weights{display:flex;flex-wrap:wrap;justify-content:center;gap:.4em .85em;margin:.4em 0}
+.tpaths .tp-stepper{display:inline-flex;align-items:center;gap:.2em}
+.tpaths .tp-stepper button{min-width:1.9em;padding:.25em .3em}
+.tpaths .tp-stepper output{min-width:1.2em;text-align:center}
+.tpaths .tp-svg{max-width:24em;margin:.35em auto}
+.tpaths .tp-edge{stroke:var(--muted);stroke-width:1.5;fill:none}
+.tpaths .tp-edge.tp-chord{stroke-dasharray:5 3}
+.tpaths .tp-edge.tp-active{stroke:var(--rust);stroke-width:2.6}
+.tpaths .tp-node circle{fill:var(--paper);stroke:var(--blue);stroke-width:1.7}
+.tpaths .tp-node.tp-active circle{stroke:var(--rust);stroke-width:2.4}
+.tpaths .tp-node text{text-anchor:middle}
+.tpaths .tp-edge-label{text-anchor:middle;fill:var(--muted)}
+.tpaths .tp-edge-label.tp-active{fill:var(--rust)}
+.tpaths .tp-grid{margin:.55em 0}
+.tpaths .tp-grid tbody tr{cursor:pointer}
+.tpaths .tp-grid tbody tr[aria-selected=true]{background:color-mix(in srgb,var(--blue) 9%,transparent)}
+.tpaths .tp-grid tbody tr:hover{background:color-mix(in srgb,var(--blue) 6%,transparent)}
+.tpaths .tp-grid th,.tpaths .tp-grid td{padding:.22em .2em}
+.tpaths .tp-pair-btn{min-height:32px;padding:.15em .35em;width:100%;text-align:center}
+.tpaths .tp-dot{display:inline-block;width:.72em;height:.72em;border-radius:50%;vertical-align:middle}
+.tpaths .tp-dot.tp-free{background:var(--blue);border:1.5px solid var(--blue)}
+.tpaths .tp-dot.tp-hole{background:none;border:1.5px dashed var(--muted)}
+.tpaths .tp-cutoff{border-right:2px solid var(--rust)}
+.tpaths .tp-stats{display:flex;flex-wrap:wrap;justify-content:center;gap:.35em 1.2em;margin:.45em 0;color:var(--muted)}
+.tpaths .tp-stats strong{color:var(--ink);font-weight:400}
+.tpaths .tp-terms{margin:.5em 0}
+.tpaths .tp-terms td,.tpaths .tp-terms th{padding:.28em .25em}
+.tpaths .tp-struck td.tp-word{text-decoration:line-through;text-decoration-color:var(--rust);color:var(--muted)}
+.tpaths .tp-survives td.tp-word{color:var(--blue)}
+.tpaths .tp-note{text-align:center;color:var(--muted);margin:.35em 0 0}

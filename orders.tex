@@ -17,6 +17,7 @@ ranges over all pairs of eventually constant integer sequences on
 \(k\ge1\) vanishing at \(1,2\). When \(l_1-l_2=0\) one may require \(\Lambda_1=\Lambda_2\). When \(g_1-g_2=0\) one may require \(H_1=H_2\) as closed groups, where the subscripts
 here index the lists.
 \end{theorem}
+\ReaderPlate{4}
 
 Necessity follows from the common first layer and
 Theorem~\ref{thm:depth}. We construct a single change of one bit
@@ -27,7 +28,8 @@ transvections fills whichever space was deficient. We delay the
 change by one precision when needed, then join the blocks without
 changing the differences.
 
-\subsection{One relation and two signs}
+\subsection{One relation and two signs}\label{subsec:one-relation}
+\ReaderPartOf{thm:separation}
 Take two orthogonal symplectic planes \(A,B\), and set
 \[
  U=A\perp B,\quad W=A\otimes B,\quad
@@ -127,11 +129,12 @@ At depth \(h+1\) take the two mixed vectors indexed by the first
 basis vectors in both planes and the second basis vectors in both.
 Their pairing is \(\pm2\). Their edge and commutator give a tensor
 with \(q=1\), since
-\([g,g']-I=(gg'-g'g)g^{-1}g'^{-1}\).
+\ReaderScope{scope:commutator}{Commutator of two elements}\([g,g']-I=(gg'-g'g)g^{-1}g'^{-1}\).\ReaderScopeEnd{}
 All earlier directions persist by doubling or squaring from depth
 \(h\ge2\). Every subsequent layer is full on \(P\).
 
 \paragraph{Sharp full levels.}
+\ReaderScope{scope:dual-vectors}{Vectors in the dual}%
 For this paragraph only, append the 45 vectors \(y+u\), with \(u\)
 in the first triple and \(y\) any nonzero binary vector in the dual
 basis of \(W^*\), at exponent \(2^r\). The lists span integrally.
@@ -158,10 +161,12 @@ space has dimension 77, still killed by \(q\).
 Thus at \(h\) the group and lattice ranks are respectively 78 and
 77, reversed after modification. At \(h+1\) both are full by the
 same commutator. Full layers give containment by successive correction
-and closedness. Consequently the Smith and group levels \((a,b)\)
-in Theorem~\ref{thm:depth} are \((2r+1,2r)\) and \((2r,2r+1)\).
+and closedness. \ReaderScopeEnd\ReaderScope{scope:sharp-levels}{Sharp full levels}%
+Consequently the Smith and group levels \((a,b)\)
+in Theorem~\ref{thm:depth} are \((2r+1,2r)\) and \((2r,2r+1)\).\ReaderScopeEnd
 
-\subsection{A relation that changes only one count}
+\subsection{A relation that changes only one count}\label{subsec:one-count}
+\ReaderPartOf{thm:separation}
 Return to the 24 directions. Add two hyperbolic planes with first
 vectors \(t,s\), enlarging \(P\) by these two radical coordinates.
 At the same exponent append
@@ -214,7 +219,8 @@ depth-\(h\) subgroup by successive correction. Subtraction does the
 same for lattices. Thus the changing object is a subgroup of index
 two in its enlarged version, and the unchanged one agrees exactly.
 
-\subsection{Delaying the change by one precision}
+\subsection{Delaying the change by one precision}\label{subsec:delay}
+\ReaderPartOf{thm:separation}
 To change orders first at precision \(h+2\) instead of \(h+1\),
 replace \(e_{11}\) in the basis of \(P\) by \(v=e_{11}+t\).
 Let \(D\) double \(v\) and fix the other basis vectors. Apply \(D\)
@@ -248,7 +254,8 @@ every depth \(j\ge h+3\). Pull back any symmetric array at depth
 The original full layers realize it modulo \(2^{j+1}\) since
 \(2(j-2)\ge j+1\), so the group corrections add. Push forward again.
 
-\subsection{Completion of the proof of Theorem~\ref{thm:separation}}
+\subsection{Completion of the proof of Theorem~\ref{thm:separation}}\label{subsec:completion}
+\ReaderPartOf{thm:separation}
 For each unit of each jump of the desired sequences take the
 corresponding rank-sixteen block, reversing settings for the opposite
 sign. Orthogonal sums multiply the orders. For two zero sequences
@@ -295,3 +302,5 @@ subtracting known squares from the appended squares and known terms
 from the indicated edges. Old walks remain available since costs
 can only decrease. This proves exact equality on the unchanged
 side and completes the construction.
+\proves{thm:separation}
+\uses{thm:depth}

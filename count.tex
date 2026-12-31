@@ -1,4 +1,4 @@
-\section{Counting the fibres}
+\section{Counting the fibres}\label{sec:fibres}
 Use coordinates \(\langle x,v\rangle=v^tJx\), so \(V^\#=V^tJ\).
 For \(g\) put \(Y=(g-I)J^{-1}\). In these coordinates multiplication
 has law \(Y*Y'=Y+Y'+YJY'\) and symplectic inversion sends \(Y\)
@@ -39,6 +39,8 @@ containing \(-[F(C_0)]\). For finite \(R\), define on \(U_0\)
    \frac{|\operatorname{im}(\phi-\psi)|}{|\operatorname{im}\phi|}.
 \]
 \end{theorem}
+\ReaderPlate{3}
+\uses{thm:chart,cor:smith,eq:linear}
 \begin{proof}
 Theorem~\ref{thm:chart} requires \(r(C)=Y\) and \(F(C)=0\).
 The substitutions in its proof work over either ring. The equation
@@ -73,7 +75,7 @@ of \(\phi\), of absolute value at most \(\binom n2\). Indeed
 \(N_{\rm alt}\) is a submodule of a free module of that rank over
 a principal ideal ring.
 
-\subsection{Where the count stabilizes}
+\subsection{Where the count stabilizes}\label{subsec:stabilizes}
 Take \(p=2\). Suppose \(\Lambda\ne0\), since otherwise every direction
 vanishes. Write \(W=\mathbf Q_2\Lambda\),
 \(W_0=W\cap\mathfrak{sp}(L)\), \(s=\dim W\), and let \(2^a\)
@@ -90,6 +92,7 @@ their nonorthogonality graph after removal of zero vectors is connected.
 When open, the least positive \(b\) with \(\Gamma_b\subseteq H\) satisfies
 \(\max(1,a-1)\le b\le a+1\). Both extremes occur.
 \end{theorem}
+\uses{thm:chart,cor:smith}
 \begin{proof}
 We have
 \[
